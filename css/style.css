@@ -105,24 +105,24 @@ nav {
   position: fixed; top: 33px; left: 0; right: 0; z-index: 100;
   display: flex; justify-content: space-between; align-items: center;
   padding: 0.65rem 3rem;
-  background: #3B0764;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
+  background: #EDE9FF;
+  border-bottom: 1px solid rgba(91,33,182,0.12);
 }
 .nav-logo {
   font-family: var(--f-heading); font-weight: 800; font-size: 1.15rem;
-  color: #fff; text-decoration: none; letter-spacing: -0.02em;
+  color: #3B0764; text-decoration: none; letter-spacing: -0.02em;
 }
 .nav-logo span { color: var(--c-gold); }
 .nav-links { display: flex; align-items: center; gap: 2rem; }
 .nav-links a {
   font-family: var(--f-heading); font-size: 0.88rem; font-weight: 600;
-  color: rgba(255,255,255,0.75); text-decoration: none;
+  color: #5B21B6; text-decoration: none;
   transition: color 0.2s;
 }
-.nav-links a:hover, .nav-links a.active { color: #fff; }
+.nav-links a:hover, .nav-links a.active { color: #3B0764; }
 .nav-cta {
-  background: rgba(255,255,255,0.15); color: #fff;
-  border: 1px solid rgba(255,255,255,0.35);
+  background: #5B21B6; color: #fff;
+  border: 1px solid #5B21B6;
   padding: 0.55rem 1.4rem; border-radius: var(--r-xl);
   text-decoration: none; font-family: var(--f-heading);
   font-weight: 700; font-size: 0.85rem;
