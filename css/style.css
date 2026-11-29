@@ -28,8 +28,8 @@
   --g-hero:     linear-gradient(160deg, #0D0721 0%, #1A0A3B 50%, #1A1033 100%);
 
   /* TIPOGRAFIA */
-  --f-heading:  'Cormorant Garamond', Georgia, serif;
-  --f-body:     'Nunito Sans', system-ui, sans-serif;
+  --f-heading:  'Lora', Georgia, serif;
+  --f-body:     'Open Sans', system-ui, sans-serif;
 
   /* ESPAÇAMENTO */
   --r-sm:  8px;
