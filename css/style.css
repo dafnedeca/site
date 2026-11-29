@@ -90,7 +90,7 @@ a { color: inherit; }
 /* ── TOPBAR ─────────────────────────────────────────────── */
 .topbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 101;
-  background: var(--c-bg);
+  background: #EDE9FF;
   color: var(--c-text);
   font-size: 0.82rem; letter-spacing: 0.03em;
   padding: 0.4rem 3rem;
