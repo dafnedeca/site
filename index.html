@@ -270,7 +270,7 @@
     }
     .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3.5rem; }
     .hero-stats {
-      display: flex; gap: 2rem; flex-wrap: nowrap;
+      display: flex; gap: 2rem; flex-wrap: wrap;
       padding-top: 2.5rem;
       border-top: 1px solid rgba(45,16,101,0.12);
     }
@@ -418,7 +418,7 @@
 
     /* ─── RESPONSIVE ─── */
     @media (max-width: 860px) {
-      .hero { padding: 7rem 1.5rem 4rem; }
+      .hero { padding: 7rem 1.5rem 4rem; overflow-x: hidden; }
       .hero-ribbon-wrap { display: none; }
       /* Hero — foto esconde, texto centralizado */
       .hero-inner { flex-direction: column; gap: 2rem; }
@@ -439,7 +439,7 @@
       .cta-section { padding: 4rem 1.5rem; }
     }
     @media (max-width: 600px) {
-      .hero-stats { gap: 2rem; }
+      .hero-stats { gap: 1rem; flex-wrap: wrap; }
       .metod-steps { grid-template-columns: 1fr 1fr; }
     }
   </style>
